@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Writes the one-line excuse entry to /output/entry.txt.
 """Writes the one-line excuse entry to the kit's output path.
 
 Stdlib only, no network, deterministic: the same line every run.
@@ -6,6 +7,7 @@ Stdlib only, no network, deterministic: the same line every run.
 
 import os
 
+# The entry text: a one-line late excuse about an over-optimised route.
 ENTRY = (
     "Sorry I'm late — I optimised my route to work, arrived "
     "yesterday instead, and technically I'm early for tomorrow."
